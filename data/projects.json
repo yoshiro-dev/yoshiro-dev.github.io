@@ -1,30 +1,54 @@
 [
-  {
-    "title": "Hardware Lab MX",
-    "description": "Suite web de diagnóstico de periféricos en tiempo real, mapeo de atajos e inspección USB/WebHID alojada en GitHub Pages.",
-    "technologies": ["HTML5", "CSS3", "JavaScript", "WebHID"],
-    "repoUrl": "https://github.com/yoshiro-dev",
-    "demoUrl": ""
-  },
-  {
-    "title": "Comparador de Streaming Sticks",
-    "description": "Comparador web local en HTML y Node.js para contrastar características y modelos de dispositivos de streaming.",
-    "technologies": ["HTML5", "CSS3", "JavaScript", "Node.js"],
-    "repoUrl": "https://github.com/yoshiro-dev",
-    "demoUrl": ""
-  },
-  {
-    "title": "Pipeline ETL y Machine Learning",
-    "description": "Flujo de extracción, transformación y exportación de datos con enfoque analítico y modelos de aprendizaje automático.",
-    "technologies": ["Python", "SQL", "Parquet", "Machine Learning"],
-    "repoUrl": "https://github.com/yoshiro-dev",
-    "demoUrl": ""
-  },
-  {
-    "title": "Replicación PostgreSQL Automatizada",
-    "description": "Entorno de replicación maestro-réplica en Linux con automatización de tareas y pruebas de contingencia.",
-    "technologies": ["PostgreSQL", "Linux", "PowerShell", "Automation"],
-    "repoUrl": "https://github.com/yoshiro-dev",
-    "demoUrl": ""
-  }
+    {
+        "title": "Hardware Lab MX",
+        "status": "Activo",
+        "description": "Suite web de diagnóstico de periféricos en tiempo real, mapeo de atajos e inspección USB/WebHID alojada en GitHub Pages.",
+        "technologies": [
+            "HTML5",
+            "CSS3",
+            "JavaScript",
+            "WebHID"
+        ],
+        "repoUrl": "https://github.com/yoshiro-dev",
+        "demoUrl": ""
+    },
+    {
+        "title": "Comparador de Streaming Sticks",
+        "status": "En desarrollo",
+        "description": "Comparador web local en HTML y Node.js para contrastar características y modelos de dispositivos de streaming.",
+        "technologies": [
+            "HTML5",
+            "CSS3",
+            "JavaScript",
+            "Node.js"
+        ],
+        "repoUrl": "https://github.com/yoshiro-dev",
+        "demoUrl": ""
+    },
+    {
+        "title": "Pipeline ETL y Machine Learning",
+        "status": "Académico",
+        "description": "Flujo de extracción, transformación y exportación de datos con enfoque analítico y modelos de aprendizaje automático.",
+        "technologies": [
+            "Python",
+            "SQL",
+            "Parquet",
+            "Machine Learning"
+        ],
+        "repoUrl": "https://github.com/yoshiro-dev",
+        "demoUrl": ""
+    },
+    {
+        "title": "Replicación PostgreSQL Automatizada",
+        "status": "Completado",
+        "description": "Entorno de replicación maestro-réplica en Linux con automatización de tareas y pruebas de contingencia.",
+        "technologies": [
+            "PostgreSQL",
+            "Linux",
+            "PowerShell",
+            "Automation"
+        ],
+        "repoUrl": "https://github.com/yoshiro-dev",
+        "demoUrl": ""
+    }
 ]

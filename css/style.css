@@ -469,18 +469,18 @@ img {
     border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
-.hero-card-header > span {
+.hero-card-header>span {
     width: 10px;
     height: 10px;
     border-radius: 50%;
     background: #FF5F57;
 }
 
-.hero-card-header > span:nth-child(2) {
+.hero-card-header>span:nth-child(2) {
     background: #FFBD2E;
 }
 
-.hero-card-header > span:nth-child(3) {
+.hero-card-header>span:nth-child(3) {
     background: #28C840;
 }
 
@@ -550,7 +550,9 @@ img {
 }
 
 @keyframes float {
-    0%, 100% {
+
+    0%,
+    100% {
         transform: translateY(0);
     }
 
@@ -572,7 +574,9 @@ img {
 }
 
 @keyframes scroll-down {
-    0%, 100% {
+
+    0%,
+    100% {
         transform: translate(-50%, 0);
     }
 
@@ -927,7 +931,7 @@ img {
     transition: var(--transition);
 }
 
-.contact-link > i:first-child {
+.contact-link>i:first-child {
     font-size: 1.35rem;
     color: var(--color-secondary);
 }
@@ -937,7 +941,7 @@ img {
     font-weight: 600;
 }
 
-.contact-link > i:last-child {
+.contact-link>i:last-child {
     margin-left: auto;
     color: var(--text-muted);
     font-size: 0.8rem;
@@ -976,6 +980,7 @@ img {
 }
 
 @media (prefers-reduced-motion: reduce) {
+
     *,
     *::before,
     *::after {
@@ -984,4 +989,24 @@ img {
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
     }
+}
+
+/* ================= PROJECT STATUS & ACTIVE NAV ================= */
+
+.project-status {
+    display: inline-block;
+    align-self: flex-start;
+    padding: 3px 10px;
+    margin-bottom: 10px;
+    font-family: var(--font-code);
+    font-size: 0.68rem;
+    font-weight: 600;
+    color: var(--color-secondary);
+    background: rgba(0, 201, 255, 0.08);
+    border: 1px solid rgba(0, 201, 255, 0.22);
+    border-radius: 999px;
+}
+
+.nav-link.active {
+    color: var(--color-secondary);
 }

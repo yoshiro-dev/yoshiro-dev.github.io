@@ -51,6 +51,16 @@ function createProjectCard(project) {
     header.appendChild(folderIcon);
     header.appendChild(links);
 
+    if (project.status) {
+        const badge = document.createElement("span");
+        badge.className = "project-status";
+        badge.textContent = project.status;
+        article.appendChild(header);
+        article.appendChild(badge);
+    } else {
+        article.appendChild(header);
+    }
+
     const title = document.createElement("h3");
     title.textContent = project.title;
 

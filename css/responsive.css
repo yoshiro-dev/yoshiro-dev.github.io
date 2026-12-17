@@ -162,6 +162,7 @@
 /* ================= SMALL PHONES (<= 480px) ================= */
 
 @media (max-width: 480px) {
+
     .tech-grid,
     .interests-grid {
         grid-template-columns: 1fr;
