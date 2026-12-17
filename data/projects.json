@@ -50,5 +50,20 @@
         ],
         "repoUrl": "https://github.com/yoshiro-dev",
         "demoUrl": ""
+    },
+    {
+        "title": "Biblioteca Virtual EPO 216",
+        "status": "Proyecto de egreso · T.S.U.",
+        "description": "Sistema web MVC de biblioteca digital educativa con gestión de PDFs, control por roles (Administrador, Docente, Alumno), visor PDF.js, asistente con Gemini AI, Google Books API y exportación de datos.",
+        "technologies": [
+            "PHP",
+            "MySQL",
+            "JavaScript",
+            "Bootstrap 5",
+            "PDF.js",
+            "Gemini AI"
+        ],
+        "repoUrl": "https://github.com/YoshiZero12/biblioteca-virtual-epo-216",
+        "demoUrl": ""
     }
 ]
