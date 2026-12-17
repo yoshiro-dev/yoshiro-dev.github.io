@@ -1,0 +1,173 @@
+/* =====================================================
+   YOSHIRO PORTFOLIO
+   Responsive Stylesheet
+   ===================================================== */
+
+/* ================= TABLET / SMALL DESKTOP (<= 992px) ================= */
+
+@media (max-width: 992px) {
+    .hero-container {
+        grid-template-columns: 1fr;
+        gap: 48px;
+    }
+
+    .hero-content {
+        text-align: center;
+    }
+
+    .hero-description {
+        margin-inline: auto;
+    }
+
+    .hero-tags,
+    .hero-buttons,
+    .hero-socials {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        max-width: 540px;
+        width: 100%;
+        margin-inline: auto;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .tech-grid,
+    .interests-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ================= MOBILE / NAVIGATION (<= 768px) ================= */
+
+@media (max-width: 768px) {
+    .section {
+        padding: 80px 0;
+    }
+
+    .section-heading {
+        margin-bottom: 45px;
+    }
+
+    .menu-toggle {
+        display: grid;
+    }
+
+    .nav-menu {
+        position: fixed;
+        top: var(--header-height);
+        left: 0;
+        right: 0;
+
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+
+        padding: 12px 5%;
+        background: var(--bg-secondary);
+        border-bottom: 1px solid var(--border-color);
+
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-10px);
+        pointer-events: none;
+        transition: var(--transition);
+    }
+
+    .nav-menu.active,
+    .nav-menu.is-open,
+    .nav-menu.open {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+        pointer-events: auto;
+    }
+
+    .nav-link {
+        display: block;
+        padding: 12px 4px;
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .nav-menu li:last-child .nav-link {
+        border-bottom: none;
+    }
+
+    .hero {
+        padding-top: calc(var(--header-height) + 32px);
+        padding-bottom: 72px;
+    }
+
+    .hero-card {
+        transform: none;
+    }
+
+    .hero-card:hover {
+        transform: translateY(-4px);
+    }
+
+    .code-content {
+        padding: 20px;
+    }
+
+    .floating-badge {
+        position: static;
+        display: inline-flex;
+        margin-top: 12px;
+        animation: none;
+    }
+
+    .badge-one {
+        margin-right: 8px;
+    }
+
+    .badge-two {
+        margin-left: 0;
+    }
+
+    .scroll-indicator {
+        display: none;
+    }
+
+    .about-cards,
+    .projects-grid,
+    .contact-content {
+        grid-template-columns: 1fr;
+    }
+
+    .timeline::before {
+        left: 21px;
+    }
+
+    .timeline-item {
+        gap: 16px;
+    }
+
+    .timeline-icon {
+        width: 44px;
+        height: 44px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 12px;
+    }
+}
+
+/* ================= SMALL PHONES (<= 480px) ================= */
+
+@media (max-width: 480px) {
+    .tech-grid,
+    .interests-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}
