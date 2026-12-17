@@ -1,0 +1,1 @@
+# yoshiro-dev.github.io
