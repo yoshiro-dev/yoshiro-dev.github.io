@@ -1,5 +1,13 @@
 const FALLBACK_PROJECTS = [
     {
+        title: "Alien Meteor",
+        status: "Publicado en CurseForge",
+        description: "Addon de Alien Evolution para Minecraft 1.20.1 Forge. Un meteorito cae cerca del jugador y entrega un reloj alienígena al azar.",
+        technologies: ["Minecraft", "Forge", "KubeJS"],
+        repoUrl: "",
+        demoUrl: "https://www.curseforge.com/minecraft/mc-mods/alien-meteor"
+    },
+    {
         title: "Hardware Lab MX",
         description: "Suite web de diagnóstico de periféricos en tiempo real, mapeo de atajos e inspección USB/WebHID alojada en GitHub Pages.",
         technologies: ["HTML5", "CSS3", "JavaScript", "WebHID"],
